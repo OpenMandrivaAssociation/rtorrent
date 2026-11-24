@@ -1,7 +1,7 @@
 %define	libtorrentver	0.16.27
 
 Name:		rtorrent
-Version:	0.16.27
+Version:	0.16.28
 Release:	1
 Summary:	Curses based BitTorrent client
 License:	GPLv2+
